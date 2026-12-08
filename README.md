@@ -8,6 +8,10 @@ I am a Data Science student and educator from Brazil, building my career in tech
 
 I am passionate about Data Analytics, Business Intelligence, Artificial Intelligence, Cybersecurity and Software Development.
 
+## 🤝 Connect with Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuribrunhera)
+
+
 ## Technologies & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -22,3 +26,67 @@ I am passionate about Data Analytics, Business Intelligence, Artificial Intellig
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS_Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=LOGO&logoColor=COR)
 ![Google_Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+
+## 🎓 Education
+
+- **Data Science** - In progress
+- **Mathematics**  - In progress
+- **History** - Completed
+- **Geography** - Completed
+- **Languages and Literature** - Completed
+- **Postgraduate Studies in Philosophy, Ethics and Citizenship** - Completed
+
+## 📜 Courses & Certifications
+- *ServiceNow CSA Training (SENAI)* - In progress
+- *Microsoft Power BI (SENAI)* - Completed
+- *Online Safety Education (ENAP)* - Completed (20h)
+- *Tech Passport Week (XP Education)* - Completed (6h)
+- *Academic Leadership Training (EFAPE)* - Completed (40h)
+
+## 🏆 Achievements & Awards
+- **🥉 Brazilian Geography Olympiad (2025)**
+Mentored a student team that earned a bronze medal in the state of São Paulo.
+
+- **📜 Brazilian National History Olympiad (2025)**
+Mentored middle school students in a national academic competition.
+
+## 🚀 Featured Projects
+### 🌐 Professional Portfolio Website
+
+A responsive professional website showcasing my portfolio, digital services and technology solutions.
+
+*Technologies:* HTML5, CSS3, JavaScript and GitHub Pages.
+
+- [🌐 Live Website](https://yuribrunherayb-source.github.io/yuri-brunhera-site/)
+
+- [📂 Source Code](https://github.com/yuribrunherayb-source/site-yuri-brunhera)
+
+### 🤖 LinkedIn Smart Assistant
+
+A Python application designed to create, schedule and manage LinkedIn posts.
+
+**Technologies:** Python, JSON and VS Code.
+
+**Status:** In development.
+
+### ❤️ Love in Python
+
+A creative Python project combining image processing, mathematical visualization and animation.
+
+**Technologies:** Python, Matplotlib and Google Colab.
+
+## 📊 Practical Case Studies
+
+### PassFit - No-Show Analysis
+
+A practical workshop focused on analyzing customer attendance and identifying no-show patterns.
+
+**Tools:** Microsoft Excel and Pivot Tables.
+
+**Key Finding:** Analyzed 900 reservations and identified an overall no-show rate of 10.56%.
+
+## 📊 GitHub Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=yuribrunherayb-source&theme=tokyonight)
+
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yuribrunherayb-source&theme=tokyonight)
